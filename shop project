@@ -1,0 +1,15 @@
+const products = [
+  {
+    id: 1,
+    name: "Face Wash",
+    price: 250,
+    image: "images/facewash.jpg"
+  },
+  {
+    id: 2,
+    name: "Moisturizer",
+    price: 400,
+    image: "images/moisturizer.jpg"
+  }
+];
+
